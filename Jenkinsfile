@@ -2,6 +2,7 @@ pipeline {
     agent any
 
     environment {
+        DOCKER = 'C:\\Users\\ADMIN\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe'
         DOCKER_IMAGE = 'mouna55/devops3'
         IMAGE_TAG = 'latest'
         CONTAINER_NAME = 'my-python-container'
