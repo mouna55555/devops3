@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'mouna55555/devops3'
+        DOCKER_IMAGE = 'mouna55/devops3'
         IMAGE_TAG = 'latest'
         CONTAINER_NAME = 'my-python-container'
         APP_PORT = '5000'
